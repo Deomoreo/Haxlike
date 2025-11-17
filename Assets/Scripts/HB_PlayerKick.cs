@@ -136,9 +136,18 @@ public class HB_PlayerKick : NetworkBehaviour
     // Se chi stai solo accompagnando la palla con closingSpeed ≈ 0, questo rimane falso.
     [Header("Anti-magnetism overlap")]
     [Tooltip("Minima closingSpeed (m/s) per consentire ContactFromPlayer quando dist < sumR.")]
-    public float minClosingSpeedForOverlap = 0.2f;
+    public float minClosingSpeedForOverlap = 0.3f;  // Increased from 0.2 to reduce magnetism
 
     // Server OR Offline simulation
+    // 
+    // Anti-magnetism contact gating:
+    // 1. Only call ContactFromPlayer when dist < sumR (overlap)
+    // 2. Require closingSpeed > minClosingSpeedForOverlap (player approaching, not escorting)
+    // 3. Require radial intent (player moving toward ball, not tangentially)
+    // 4. Apply cooldowns and depth tolerances to prevent micro-correction accumulation
+    //
+    // This eliminates magnetism by ensuring contact only happens during real collisions,
+    // not when player is merely running near or paralleling the ball.
     void FixedUpdate()
     {
         // Only simulate on server in online mode; always simulate in offline
@@ -171,11 +180,16 @@ public class HB_PlayerKick : NetworkBehaviour
         {
             float penetrationDepth = sumR - dist;
 
-            // NOVITÀ: richiediamo una closingSpeed minima per trattare l'overlap.
-            // Se stai solo accompagnando (closingSpeed ~ 0), non correggiamo → niente effetto calamita.
+            // Anti-magnetism gating: require minimum closingSpeed AND radial intent
+            // If just escorting (closingSpeed ~ 0) or moving tangentially, don't correct
             bool closingEnough = closingSpeed > minClosingSpeedForOverlap;
+            
+            // Check radial vs tangential motion: player must be moving primarily toward ball
+            float radialSpeed = Mathf.Max(0f, pN); // Player's radial approach component
+            float tangentialSpeed = Mathf.Sqrt(Mathf.Max(0f, pvel.sqrMagnitude - pN * pN));
+            bool radialIntent = radialSpeed > tangentialSpeed * 0.5f; // More radial than tangential
 
-            bool allow = closingEnough &&
+            bool allow = closingEnough && radialIntent &&
                          (penetrationDepth > overlapDepthTolerance ||
                           (now - lastOverlapResolveTime) >= overlapCooldown);
 
@@ -183,7 +197,7 @@ public class HB_PlayerKick : NetworkBehaviour
             {
                 ball.ContactFromPlayer(ppos, pvel, playerRadius);
                 if (debugMagnetism)
-                    Debug.Log($"[Magnet] OVERLAP resolve dist={dist:F3} penDepth={penetrationDepth:F3} closing={closingSpeed:F3}");
+                    Debug.Log($"[Magnet] OVERLAP resolve dist={dist:F3} penDepth={penetrationDepth:F3} closing={closingSpeed:F3} radial={radialSpeed:F3} tangential={tangentialSpeed:F3}");
                 lastOverlapResolveTime = now;
                 lastOverlapDist = dist;
                 if (!suppressNextOverlapStamp)
@@ -194,7 +208,7 @@ public class HB_PlayerKick : NetworkBehaviour
             }
             else if (debugMagnetism)
             {
-                Debug.Log($"[Magnet] OVERLAP skipped(dist={dist:F3} pen={penetrationDepth:F3} closing={closingSpeed:F3} Δt={(now - lastOverlapResolveTime):F3})");
+                Debug.Log($"[Magnet] OVERLAP skipped(dist={dist:F3} pen={penetrationDepth:F3} closing={closingSpeed:F3} radial={radialSpeed:F3} tangential={tangentialSpeed:F3} Δt={(now - lastOverlapResolveTime):F3})");
             }
         }
         // No predictive contacts
