@@ -1,0 +1,575 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="70" result="Failed(Child)" total="70" passed="30" failed="8" inconclusive="0" skipped="32" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2025-11-17 13:00:44Z" end-time="2025-11-17 13:01:01Z" duration="16,8202006">
+  <test-suite type="TestSuite" id="1080" name="Haxlike" fullname="Haxlike" runstate="Runnable" testcasecount="70" result="Failed" site="Child" start-time="2025-11-17 13:00:44Z" end-time="2025-11-17 13:01:01Z" duration="16.820201" total="70" passed="30" failed="8" inconclusive="0" skipped="32" asserts="0">
+    <properties />
+    <failure>
+      <message><![CDATA[One or more child tests had errors]]></message>
+    </failure>
+    <test-suite type="Assembly" id="1157" name="PlayModeTests.dll" fullname="C:/Unity/Haxlike/Library/ScriptAssemblies/PlayModeTests.dll" runstate="Runnable" testcasecount="70" result="Failed" site="Child" start-time="2025-11-17 13:00:44Z" end-time="2025-11-17 13:01:01Z" duration="16.813838" total="70" passed="30" failed="8" inconclusive="0" skipped="32" asserts="0">
+      <properties>
+        <property name="_PID" value="2780" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+      </properties>
+      <failure>
+        <message><![CDATA[One or more child tests had errors]]></message>
+      </failure>
+      <test-suite type="TestSuite" id="1158" name="PlayModeTests" fullname="PlayModeTests" runstate="Runnable" testcasecount="70" result="Failed" site="Child" start-time="2025-11-17 13:00:44Z" end-time="2025-11-17 13:01:01Z" duration="16.812766" total="70" passed="30" failed="8" inconclusive="0" skipped="32" asserts="0">
+        <properties />
+        <failure>
+          <message><![CDATA[One or more child tests had errors]]></message>
+        </failure>
+        <test-suite type="TestFixture" id="1081" name="BasicPlayModeTests" fullname="PlayModeTests.BasicPlayModeTests" classname="PlayModeTests.BasicPlayModeTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2025-11-17 13:00:44Z" end-time="2025-11-17 13:00:44Z" duration="0.023964" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-case id="1082" name="SceneStarts_WithActiveGameObject" fullname="PlayModeTests.BasicPlayModeTests.SceneStarts_WithActiveGameObject" methodname="SceneStarts_WithActiveGameObject" classname="PlayModeTests.BasicPlayModeTests" runstate="Runnable" seed="2066605541" result="Passed" start-time="2025-11-17 13:00:44Z" end-time="2025-11-17 13:00:44Z" duration="0.013538" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+          </test-case>
+        </test-suite>
+        <test-suite type="TestFixture" id="1083" name="HB_BallAloneTests" fullname="PlayModeTests.HB_BallAloneTests" classname="PlayModeTests.HB_BallAloneTests" runstate="Runnable" testcasecount="5" result="Failed" site="Child" start-time="2025-11-17 13:00:44Z" end-time="2025-11-17 13:00:46Z" duration="1.750316" total="5" passed="4" failed="1" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-case id="1088" name="CornerBounce_TopRight_Stable" fullname="PlayModeTests.HB_BallAloneTests.CornerBounce_TopRight_Stable" methodname="CornerBounce_TopRight_Stable" classname="PlayModeTests.HB_BallAloneTests" runstate="Runnable" seed="183606233" result="Passed" start-time="2025-11-17 13:00:44Z" end-time="2025-11-17 13:00:44Z" duration="0.169787" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+          </test-case>
+          <test-case id="1084" name="Friction_MonotonicDecrease" fullname="PlayModeTests.HB_BallAloneTests.Friction_MonotonicDecrease" methodname="Friction_MonotonicDecrease" classname="PlayModeTests.HB_BallAloneTests" runstate="Runnable" seed="197708589" result="Failed" start-time="2025-11-17 13:00:44Z" end-time="2025-11-17 13:00:45Z" duration="0.783836" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+            <failure>
+              <message><![CDATA[  Ball didn't slow down enough
+  Expected: less than 1.5f
+  But was:  2.00691581f
+]]></message>
+              <stack-trace><![CDATA[at PlayModeTests.HB_BallAloneTests+<Friction_MonotonicDecrease>d__11.MoveNext () [0x0017c] in C:\Unity\Haxlike\Assets\Tests\PlayMode\HB_BallAloneTests.cs:130
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0004e] in .\Library\PackageCache\com.unity.test-framework@1.1.33\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:46
+]]></stack-trace>
+            </failure>
+          </test-case>
+          <test-case id="1085" name="MaxSpeed_MultipleKicks_Clamped" fullname="PlayModeTests.HB_BallAloneTests.MaxSpeed_MultipleKicks_Clamped" methodname="MaxSpeed_MultipleKicks_Clamped" classname="PlayModeTests.HB_BallAloneTests" runstate="Runnable" seed="391473587" result="Passed" start-time="2025-11-17 13:00:45Z" end-time="2025-11-17 13:00:45Z" duration="0.161783" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+          </test-case>
+          <test-case id="1087" name="WallBounce_RightWall_Diagonal" fullname="PlayModeTests.HB_BallAloneTests.WallBounce_RightWall_Diagonal" methodname="WallBounce_RightWall_Diagonal" classname="PlayModeTests.HB_BallAloneTests" runstate="Runnable" seed="1832431722" result="Passed" start-time="2025-11-17 13:00:45Z" end-time="2025-11-17 13:00:46Z" duration="0.233345" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+          </test-case>
+          <test-case id="1086" name="WallBounce_RightWall_Perpendicular" fullname="PlayModeTests.HB_BallAloneTests.WallBounce_RightWall_Perpendicular" methodname="WallBounce_RightWall_Perpendicular" classname="PlayModeTests.HB_BallAloneTests" runstate="Runnable" seed="178344169" result="Passed" start-time="2025-11-17 13:00:46Z" end-time="2025-11-17 13:00:46Z" duration="0.399348" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+          </test-case>
+        </test-suite>
+        <test-suite type="TestFixture" id="1089" name="HB_ComprehensivePhysicsTests" fullname="PlayModeTests.HB_ComprehensivePhysicsTests" classname="PlayModeTests.HB_ComprehensivePhysicsTests" runstate="Runnable" testcasecount="18" result="Failed" site="Child" start-time="2025-11-17 13:00:46Z" end-time="2025-11-17 13:00:55Z" duration="9.033068" total="18" passed="16" failed="2" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-case id="1094" name="BallAlone_CornerBounce_Stable" fullname="PlayModeTests.HB_ComprehensivePhysicsTests.BallAlone_CornerBounce_Stable" methodname="BallAlone_CornerBounce_Stable" classname="PlayModeTests.HB_ComprehensivePhysicsTests" runstate="Runnable" seed="1406687862" result="Passed" start-time="2025-11-17 13:00:46Z" end-time="2025-11-17 13:00:46Z" duration="0.131803" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+          </test-case>
+          <test-case id="1090" name="BallAlone_Friction_SpeedDecreases" fullname="PlayModeTests.HB_ComprehensivePhysicsTests.BallAlone_Friction_SpeedDecreases" methodname="BallAlone_Friction_SpeedDecreases" classname="PlayModeTests.HB_ComprehensivePhysicsTests" runstate="Runnable" seed="7166894" result="Failed" start-time="2025-11-17 13:00:46Z" end-time="2025-11-17 13:00:47Z" duration="0.782968" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+            <failure>
+              <message><![CDATA[  Ball didn't slow down enough
+  Expected: less than 1.5f
+  But was:  2.00691581f
+]]></message>
+              <stack-trace><![CDATA[at PlayModeTests.HB_ComprehensivePhysicsTests+<BallAlone_Friction_SpeedDecreases>d__14.MoveNext () [0x0017c] in C:\Unity\Haxlike\Assets\Tests\PlayMode\HB_ComprehensivePhysicsTests.cs:165
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0004e] in .\Library\PackageCache\com.unity.test-framework@1.1.33\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:46
+]]></stack-trace>
+            </failure>
+          </test-case>
+          <test-case id="1091" name="BallAlone_MaxSpeed_Enforced" fullname="PlayModeTests.HB_ComprehensivePhysicsTests.BallAlone_MaxSpeed_Enforced" methodname="BallAlone_MaxSpeed_Enforced" classname="PlayModeTests.HB_ComprehensivePhysicsTests" runstate="Runnable" seed="1321799574" result="Passed" start-time="2025-11-17 13:00:47Z" end-time="2025-11-17 13:00:47Z" duration="0.166184" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+          </test-case>
+          <test-case id="1093" name="BallAlone_WallBounce_Diagonal" fullname="PlayModeTests.HB_ComprehensivePhysicsTests.BallAlone_WallBounce_Diagonal" methodname="BallAlone_WallBounce_Diagonal" classname="PlayModeTests.HB_ComprehensivePhysicsTests" runstate="Runnable" seed="482804173" result="Passed" start-time="2025-11-17 13:00:47Z" end-time="2025-11-17 13:00:47Z" duration="0.233234" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+          </test-case>
+          <test-case id="1092" name="BallAlone_WallBounce_Perpendicular" fullname="PlayModeTests.HB_ComprehensivePhysicsTests.BallAlone_WallBounce_Perpendicular" methodname="BallAlone_WallBounce_Perpendicular" classname="PlayModeTests.HB_ComprehensivePhysicsTests" runstate="Runnable" seed="148415107" result="Passed" start-time="2025-11-17 13:00:47Z" end-time="2025-11-17 13:00:48Z" duration="0.399734" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+          </test-case>
+          <test-case id="1106" name="EdgeCase_CornerDribbling_StaysInBounds" fullname="PlayModeTests.HB_ComprehensivePhysicsTests.EdgeCase_CornerDribbling_StaysInBounds" methodname="EdgeCase_CornerDribbling_StaysInBounds" classname="PlayModeTests.HB_ComprehensivePhysicsTests" runstate="Runnable" seed="1600237633" result="Passed" start-time="2025-11-17 13:00:48Z" end-time="2025-11-17 13:00:48Z" duration="0.616520" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+          </test-case>
+          <test-case id="1102" name="EdgeCase_DiagonalDribblingNearWall_Stable" fullname="PlayModeTests.HB_ComprehensivePhysicsTests.EdgeCase_DiagonalDribblingNearWall_Stable" methodname="EdgeCase_DiagonalDribblingNearWall_Stable" classname="PlayModeTests.HB_ComprehensivePhysicsTests" runstate="Runnable" seed="1603940886" result="Passed" start-time="2025-11-17 13:00:48Z" end-time="2025-11-17 13:00:49Z" duration="0.816515" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+          </test-case>
+          <test-case id="1105" name="EdgeCase_ExcessiveImpulse_Clamped" fullname="PlayModeTests.HB_ComprehensivePhysicsTests.EdgeCase_ExcessiveImpulse_Clamped" methodname="EdgeCase_ExcessiveImpulse_Clamped" classname="PlayModeTests.HB_ComprehensivePhysicsTests" runstate="Runnable" seed="1822181478" result="Passed" start-time="2025-11-17 13:00:49Z" end-time="2025-11-17 13:00:49Z" duration="0.149725" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+          </test-case>
+          <test-case id="1107" name="EdgeCase_GrazingWallBounce_TangentDominant" fullname="PlayModeTests.HB_ComprehensivePhysicsTests.EdgeCase_GrazingWallBounce_TangentDominant" methodname="EdgeCase_GrazingWallBounce_TangentDominant" classname="PlayModeTests.HB_ComprehensivePhysicsTests" runstate="Runnable" seed="580524476" result="Passed" start-time="2025-11-17 13:00:49Z" end-time="2025-11-17 13:00:49Z" duration="0.166379" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+          </test-case>
+          <test-case id="1101" name="EdgeCase_HighSpeedBall_Stable" fullname="PlayModeTests.HB_ComprehensivePhysicsTests.EdgeCase_HighSpeedBall_Stable" methodname="EdgeCase_HighSpeedBall_Stable" classname="PlayModeTests.HB_ComprehensivePhysicsTests" runstate="Runnable" seed="1897079800" result="Passed" start-time="2025-11-17 13:00:49Z" end-time="2025-11-17 13:00:51Z" duration="1.799779" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+          </test-case>
+          <test-case id="1104" name="EdgeCase_ZeroVelocity_NoMovement" fullname="PlayModeTests.HB_ComprehensivePhysicsTests.EdgeCase_ZeroVelocity_NoMovement" methodname="EdgeCase_ZeroVelocity_NoMovement" classname="PlayModeTests.HB_ComprehensivePhysicsTests" runstate="Runnable" seed="105603382" result="Passed" start-time="2025-11-17 13:00:51Z" end-time="2025-11-17 13:00:52Z" duration="0.533254" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+          </test-case>
+          <test-case id="1103" name="EdgeCase_ZigZagDribbling_ForwardProgress" fullname="PlayModeTests.HB_ComprehensivePhysicsTests.EdgeCase_ZigZagDribbling_ForwardProgress" methodname="EdgeCase_ZigZagDribbling_ForwardProgress" classname="PlayModeTests.HB_ComprehensivePhysicsTests" runstate="Runnable" seed="1794218055" result="Passed" start-time="2025-11-17 13:00:52Z" end-time="2025-11-17 13:00:53Z" duration="0.783029" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+          </test-case>
+          <test-case id="1098" name="Kick_AtAngle_DirectionCorrect" fullname="PlayModeTests.HB_ComprehensivePhysicsTests.Kick_AtAngle_DirectionCorrect" methodname="Kick_AtAngle_DirectionCorrect" classname="PlayModeTests.HB_ComprehensivePhysicsTests" runstate="Runnable" seed="554725970" result="Passed" start-time="2025-11-17 13:00:53Z" end-time="2025-11-17 13:00:53Z" duration="0.133023" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+          </test-case>
+          <test-case id="1100" name="Kick_OutOfRange_NoEffect" fullname="PlayModeTests.HB_ComprehensivePhysicsTests.Kick_OutOfRange_NoEffect" methodname="Kick_OutOfRange_NoEffect" classname="PlayModeTests.HB_ComprehensivePhysicsTests" runstate="Runnable" seed="395679922" result="Passed" start-time="2025-11-17 13:00:53Z" end-time="2025-11-17 13:00:53Z" duration="0.133237" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+          </test-case>
+          <test-case id="1099" name="Kick_RateLimiting_OnePerCooldown" fullname="PlayModeTests.HB_ComprehensivePhysicsTests.Kick_RateLimiting_OnePerCooldown" methodname="Kick_RateLimiting_OnePerCooldown" classname="PlayModeTests.HB_ComprehensivePhysicsTests" runstate="Runnable" seed="1033114899" result="Failed" start-time="2025-11-17 13:00:53Z" end-time="2025-11-17 13:00:53Z" duration="0.133342" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+            <failure>
+              <message><![CDATA[  First kick failed
+  Expected: greater than 0.5f
+  But was:  0.0f
+]]></message>
+              <stack-trace><![CDATA[at PlayModeTests.HB_ComprehensivePhysicsTests+<Kick_RateLimiting_OnePerCooldown>d__23.MoveNext () [0x00229] in C:\Unity\Haxlike\Assets\Tests\PlayMode\HB_ComprehensivePhysicsTests.cs:528
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0004e] in .\Library\PackageCache\com.unity.test-framework@1.1.33\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:46
+]]></stack-trace>
+            </failure>
+          </test-case>
+          <test-case id="1097" name="MultiPlayer_SequentialDribbling_SmoothTransition" fullname="PlayModeTests.HB_ComprehensivePhysicsTests.MultiPlayer_SequentialDribbling_SmoothTransition" methodname="MultiPlayer_SequentialDribbling_SmoothTransition" classname="PlayModeTests.HB_ComprehensivePhysicsTests" runstate="Runnable" seed="89464329" result="Passed" start-time="2025-11-17 13:00:53Z" end-time="2025-11-17 13:00:54Z" duration="0.699542" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+          </test-case>
+          <test-case id="1096" name="MultiPlayer_TwoNearBall_NoMagnetism" fullname="PlayModeTests.HB_ComprehensivePhysicsTests.MultiPlayer_TwoNearBall_NoMagnetism" methodname="MultiPlayer_TwoNearBall_NoMagnetism" classname="PlayModeTests.HB_ComprehensivePhysicsTests" runstate="Runnable" seed="845562232" result="Passed" start-time="2025-11-17 13:00:54Z" end-time="2025-11-17 13:00:54Z" duration="0.533247" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+          </test-case>
+          <test-case id="1095" name="WallSliding_Bottom_ParallelMotion" fullname="PlayModeTests.HB_ComprehensivePhysicsTests.WallSliding_Bottom_ParallelMotion" methodname="WallSliding_Bottom_ParallelMotion" classname="PlayModeTests.HB_ComprehensivePhysicsTests" runstate="Runnable" seed="829798183" result="Passed" start-time="2025-11-17 13:00:54Z" end-time="2025-11-17 13:00:55Z" duration="0.816405" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+          </test-case>
+        </test-suite>
+        <test-suite type="TestFixture" id="1108" name="HB_ExtendedPhysicsTests" fullname="PlayModeTests.HB_ExtendedPhysicsTests" classname="PlayModeTests.HB_ExtendedPhysicsTests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2025-11-17 13:00:55Z" end-time="2025-11-17 13:01:00Z" duration="4.616302" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-case id="1116" name="CornerPush_StaysInBounds" fullname="PlayModeTests.HB_ExtendedPhysicsTests.CornerPush_StaysInBounds" methodname="CornerPush_StaysInBounds" classname="PlayModeTests.HB_ExtendedPhysicsTests" runstate="Runnable" seed="1126815395" result="Passed" start-time="2025-11-17 13:00:55Z" end-time="2025-11-17 13:00:56Z" duration="0.548695" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+          </test-case>
+          <test-case id="1110" name="DiagonalDribble_KeepsDirection" fullname="PlayModeTests.HB_ExtendedPhysicsTests.DiagonalDribble_KeepsDirection" methodname="DiagonalDribble_KeepsDirection" classname="PlayModeTests.HB_ExtendedPhysicsTests" runstate="Runnable" seed="1301768018" result="Passed" start-time="2025-11-17 13:00:56Z" end-time="2025-11-17 13:00:56Z" duration="0.533287" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+          </test-case>
+          <test-case id="1114" name="ExcessiveSpeed_Clamped" fullname="PlayModeTests.HB_ExtendedPhysicsTests.ExcessiveSpeed_Clamped" methodname="ExcessiveSpeed_Clamped" classname="PlayModeTests.HB_ExtendedPhysicsTests" runstate="Runnable" seed="1154421854" result="Passed" start-time="2025-11-17 13:00:56Z" end-time="2025-11-17 13:00:56Z" duration="0.149451" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+          </test-case>
+          <test-case id="1112" name="FastBallHitsWall_BounceReduced" fullname="PlayModeTests.HB_ExtendedPhysicsTests.FastBallHitsWall_BounceReduced" methodname="FastBallHitsWall_BounceReduced" classname="PlayModeTests.HB_ExtendedPhysicsTests" runstate="Runnable" seed="1192770424" result="Passed" start-time="2025-11-17 13:00:56Z" end-time="2025-11-17 13:00:57Z" duration="1.083101" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+          </test-case>
+          <test-case id="1109" name="ParallelMovement_NoMagnetism" fullname="PlayModeTests.HB_ExtendedPhysicsTests.ParallelMovement_NoMagnetism" methodname="ParallelMovement_NoMagnetism" classname="PlayModeTests.HB_ExtendedPhysicsTests" runstate="Runnable" seed="1529731751" result="Passed" start-time="2025-11-17 13:00:57Z" end-time="2025-11-17 13:00:58Z" duration="0.616444" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+          </test-case>
+          <test-case id="1113" name="SamePosition_NoNaN" fullname="PlayModeTests.HB_ExtendedPhysicsTests.SamePosition_NoNaN" methodname="SamePosition_NoNaN" classname="PlayModeTests.HB_ExtendedPhysicsTests" runstate="Runnable" seed="1289390848" result="Passed" start-time="2025-11-17 13:00:58Z" end-time="2025-11-17 13:00:58Z" duration="0.266534" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+          </test-case>
+          <test-case id="1111" name="WallSlide_MovesParallel" fullname="PlayModeTests.HB_ExtendedPhysicsTests.WallSlide_MovesParallel" methodname="WallSlide_MovesParallel" classname="PlayModeTests.HB_ExtendedPhysicsTests" runstate="Runnable" seed="25292257" result="Passed" start-time="2025-11-17 13:00:58Z" end-time="2025-11-17 13:00:59Z" duration="0.699773" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+          </test-case>
+          <test-case id="1115" name="ZigZagDribble_Progresses" fullname="PlayModeTests.HB_ExtendedPhysicsTests.ZigZagDribble_Progresses" methodname="ZigZagDribble_Progresses" classname="PlayModeTests.HB_ExtendedPhysicsTests" runstate="Runnable" seed="772668306" result="Passed" start-time="2025-11-17 13:00:59Z" end-time="2025-11-17 13:01:00Z" duration="0.716464" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+          </test-case>
+        </test-suite>
+        <test-suite type="TestFixture" id="1117" name="HB_HaxballCoreScenariosTests" fullname="PlayModeTests.HB_HaxballCoreScenariosTests" classname="PlayModeTests.HB_HaxballCoreScenariosTests" runstate="Runnable" testcasecount="6" result="Failed" site="Child" start-time="2025-11-17 13:01:00Z" end-time="2025-11-17 13:01:01Z" duration="1.383189" total="6" passed="1" failed="5" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <failure>
+            <message><![CDATA[One or more child tests had errors]]></message>
+          </failure>
+          <test-case id="1119" name="Dribble_ConstantPush_PlayerBehind_BallAhead" fullname="PlayModeTests.HB_HaxballCoreScenariosTests.Dribble_ConstantPush_PlayerBehind_BallAhead" methodname="Dribble_ConstantPush_PlayerBehind_BallAhead" classname="PlayModeTests.HB_HaxballCoreScenariosTests" runstate="Runnable" seed="1966371754" result="Failed" start-time="2025-11-17 13:01:00Z" end-time="2025-11-17 13:01:00Z" duration="0.182534" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+            <failure>
+              <message><![CDATA[  Ball non in distanza di contatto al tick 2: dist=0,7194, sumR=0,5900
+  Expected: less than or equal to 0.0700000003f
+  But was:  0.129360139f
+]]></message>
+              <stack-trace><![CDATA[at PlayModeTests.HB_HaxballCoreScenariosTests+<Dribble_ConstantPush_PlayerBehind_BallAhead>d__15.MoveNext () [0x003e9] in C:\Unity\Haxlike\Assets\Tests\PlayMode\HB_HaxballCoreScenariosTests.cs:270
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0004e] in .\Library\PackageCache\com.unity.test-framework@1.1.33\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:46
+]]></stack-trace>
+            </failure>
+          </test-case>
+          <test-case id="1120" name="Dribble_Then_Release_BallDetachesAndSlowsDown" fullname="PlayModeTests.HB_HaxballCoreScenariosTests.Dribble_Then_Release_BallDetachesAndSlowsDown" methodname="Dribble_Then_Release_BallDetachesAndSlowsDown" classname="PlayModeTests.HB_HaxballCoreScenariosTests" runstate="Runnable" seed="1373240627" result="Failed" start-time="2025-11-17 13:01:00Z" end-time="2025-11-17 13:01:00Z" duration="0.166348" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+            <failure>
+              <message><![CDATA[  Non a contatto corretto in fase1 tick 2: dist=0,7194, sumR=0,5900
+  Expected: less than or equal to 0.0700000003f
+  But was:  0.129360139f
+]]></message>
+              <stack-trace><![CDATA[at PlayModeTests.HB_HaxballCoreScenariosTests+<Dribble_Then_Release_BallDetachesAndSlowsDown>d__16.MoveNext () [0x003dd] in C:\Unity\Haxlike\Assets\Tests\PlayMode\HB_HaxballCoreScenariosTests.cs:334
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0004e] in .\Library\PackageCache\com.unity.test-framework@1.1.33\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:46
+]]></stack-trace>
+            </failure>
+          </test-case>
+          <test-case id="1118" name="IdlePlayerNearBall_NoMagnetism" fullname="PlayModeTests.HB_HaxballCoreScenariosTests.IdlePlayerNearBall_NoMagnetism" methodname="IdlePlayerNearBall_NoMagnetism" classname="PlayModeTests.HB_HaxballCoreScenariosTests" runstate="Runnable" seed="621297111" result="Passed" start-time="2025-11-17 13:01:00Z" end-time="2025-11-17 13:01:01Z" duration="0.632945" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+          </test-case>
+          <test-case id="1122" name="Kick_Close_NoWall_LaunchesForward" fullname="PlayModeTests.HB_HaxballCoreScenariosTests.Kick_Close_NoWall_LaunchesForward" methodname="Kick_Close_NoWall_LaunchesForward" classname="PlayModeTests.HB_HaxballCoreScenariosTests" runstate="Runnable" seed="788379944" result="Failed" start-time="2025-11-17 13:01:01Z" end-time="2025-11-17 13:01:01Z" duration="0.133107" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+            <failure>
+              <message><![CDATA[  Kick troppo debole: |v|=0,00, expected≈5,00
+  Expected: greater than 2.5f
+  But was:  0.0f
+]]></message>
+              <stack-trace><![CDATA[at PlayModeTests.HB_HaxballCoreScenariosTests+<Kick_Close_NoWall_LaunchesForward>d__18.MoveNext () [0x0026a] in C:\Unity\Haxlike\Assets\Tests\PlayMode\HB_HaxballCoreScenariosTests.cs:479
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0004e] in .\Library\PackageCache\com.unity.test-framework@1.1.33\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:46
+]]></stack-trace>
+            </failure>
+          </test-case>
+          <test-case id="1123" name="Kick_TowardRightWall_BouncesBackReduced" fullname="PlayModeTests.HB_HaxballCoreScenariosTests.Kick_TowardRightWall_BouncesBackReduced" methodname="Kick_TowardRightWall_BouncesBackReduced" classname="PlayModeTests.HB_HaxballCoreScenariosTests" runstate="Runnable" seed="69696706" result="Failed" start-time="2025-11-17 13:01:01Z" end-time="2025-11-17 13:01:01Z" duration="0.133220" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+            <failure>
+              <message><![CDATA[  Post-kick velocity non verso il muro: vx0=0,000
+  Expected: greater than 0.0f
+  But was:  0.0f
+]]></message>
+              <stack-trace><![CDATA[at PlayModeTests.HB_HaxballCoreScenariosTests+<Kick_TowardRightWall_BouncesBackReduced>d__19.MoveNext () [0x00234] in C:\Unity\Haxlike\Assets\Tests\PlayMode\HB_HaxballCoreScenariosTests.cs:516
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0004e] in .\Library\PackageCache\com.unity.test-framework@1.1.33\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:46
+]]></stack-trace>
+            </failure>
+          </test-case>
+          <test-case id="1121" name="PushAgainstRightWall_NoBounce_StaysPinned" fullname="PlayModeTests.HB_HaxballCoreScenariosTests.PushAgainstRightWall_NoBounce_StaysPinned" methodname="PushAgainstRightWall_NoBounce_StaysPinned" classname="PlayModeTests.HB_HaxballCoreScenariosTests" runstate="Runnable" seed="1800387077" result="Failed" start-time="2025-11-17 13:01:01Z" end-time="2025-11-17 13:01:01Z" duration="0.133105" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+            <failure>
+              <message><![CDATA[  Ball bounced left with vx=-1,980 (tick 0)
+  Expected: greater than -0.0799999982f
+  But was:  -1.98000002f
+]]></message>
+              <stack-trace><![CDATA[at PlayModeTests.HB_HaxballCoreScenariosTests+<PushAgainstRightWall_NoBounce_StaysPinned>d__17.MoveNext () [0x003d1] in C:\Unity\Haxlike\Assets\Tests\PlayMode\HB_HaxballCoreScenariosTests.cs:418
+at UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0004e] in .\Library\PackageCache\com.unity.test-framework@1.1.33\UnityEngine.TestRunner\NUnitExtensions\Attributes\TestEnumerator.cs:46
+]]></stack-trace>
+            </failure>
+          </test-case>
+        </test-suite>
+        <test-suite type="TestFixture" id="1124" name="HB_IntegrationPlayModeTests" fullname="PlayModeTests.HB_IntegrationPlayModeTests" classname="PlayModeTests.HB_IntegrationPlayModeTests" runstate="Ignored" testcasecount="32" result="Skipped" label="Ignored" site="SetUp" start-time="2025-11-17 13:01:01Z" end-time="2025-11-17 13:01:01Z" duration="0.003151" total="32" passed="0" failed="0" inconclusive="0" skipped="32" asserts="0">
+          <properties>
+            <property name="_SKIPREASON" value="Using HB_HaxballCoreScenariosTests for now" />
+          </properties>
+          <reason>
+            <message><![CDATA[Using HB_HaxballCoreScenariosTests for now]]></message>
+          </reason>
+          <test-case id="1126" name="ArcPath_AroundBall_NoPull" fullname="PlayModeTests.HB_IntegrationPlayModeTests.ArcPath_AroundBall_NoPull" methodname="ArcPath_AroundBall_NoPull" classname="PlayModeTests.HB_IntegrationPlayModeTests" runstate="Runnable" seed="1785254850" result="Skipped" label="Ignored" site="Parent" start-time="0001-01-01 00:00:00Z" end-time="0001-01-01 00:00:00Z" duration="0.000000" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+            <reason>
+              <message><![CDATA[OneTimeSetUp: Using HB_HaxballCoreScenariosTests for now]]></message>
+            </reason>
+          </test-case>
+          <test-case id="1140" name="BallApproachesPlayerRetreats_NoContact" fullname="PlayModeTests.HB_IntegrationPlayModeTests.BallApproachesPlayerRetreats_NoContact" methodname="BallApproachesPlayerRetreats_NoContact" classname="PlayModeTests.HB_IntegrationPlayModeTests" runstate="Runnable" seed="2045603745" result="Skipped" label="Ignored" site="Parent" start-time="0001-01-01 00:00:00Z" end-time="0001-01-01 00:00:00Z" duration="0.000000" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+            <reason>
+              <message><![CDATA[OneTimeSetUp: Using HB_HaxballCoreScenariosTests for now]]></message>
+            </reason>
+          </test-case>
+          <test-case id="1132" name="BallSlowDrift_PlayerNear_NoAmplification" fullname="PlayModeTests.HB_IntegrationPlayModeTests.BallSlowDrift_PlayerNear_NoAmplification" methodname="BallSlowDrift_PlayerNear_NoAmplification" classname="PlayModeTests.HB_IntegrationPlayModeTests" runstate="Runnable" seed="890677311" result="Skipped" label="Ignored" site="Parent" start-time="0001-01-01 00:00:00Z" end-time="0001-01-01 00:00:00Z" duration="0.000000" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+            <reason>
+              <message><![CDATA[OneTimeSetUp: Using HB_HaxballCoreScenariosTests for now]]></message>
+            </reason>
+          </test-case>
+          <test-case id="1145" name="Circle_WithJitter_OutsideBand_NoPull" fullname="PlayModeTests.HB_IntegrationPlayModeTests.Circle_WithJitter_OutsideBand_NoPull" methodname="Circle_WithJitter_OutsideBand_NoPull" classname="PlayModeTests.HB_IntegrationPlayModeTests" runstate="Runnable" seed="1539915335" result="Skipped" label="Ignored" site="Parent" start-time="0001-01-01 00:00:00Z" end-time="0001-01-01 00:00:00Z" duration="0.000000" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+            <reason>
+              <message><![CDATA[OneTimeSetUp: Using HB_HaxballCoreScenariosTests for now]]></message>
+            </reason>
+          </test-case>
+          <test-case id="1141" name="CircleNearEdge_JustOutsideNearBand_NoStamp_NoPull" fullname="PlayModeTests.HB_IntegrationPlayModeTests.CircleNearEdge_JustOutsideNearBand_NoStamp_NoPull" methodname="CircleNearEdge_JustOutsideNearBand_NoStamp_NoPull" classname="PlayModeTests.HB_IntegrationPlayModeTests" runstate="Runnable" seed="1878418186" result="Skipped" label="Ignored" site="Parent" start-time="0001-01-01 00:00:00Z" end-time="0001-01-01 00:00:00Z" duration="0.000000" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+            <reason>
+              <message><![CDATA[OneTimeSetUp: Using HB_HaxballCoreScenariosTests for now]]></message>
+            </reason>
+          </test-case>
+          <test-case id="1144" name="CircleVaryingSpeed_Edge_NoPull" fullname="PlayModeTests.HB_IntegrationPlayModeTests.CircleVaryingSpeed_Edge_NoPull" methodname="CircleVaryingSpeed_Edge_NoPull" classname="PlayModeTests.HB_IntegrationPlayModeTests" runstate="Runnable" seed="1820379826" result="Skipped" label="Ignored" site="Parent" start-time="0001-01-01 00:00:00Z" end-time="0001-01-01 00:00:00Z" duration="0.000000" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+            <reason>
+              <message><![CDATA[OneTimeSetUp: Using HB_HaxballCoreScenariosTests for now]]></message>
+            </reason>
+          </test-case>
+          <test-case id="1142" name="CircleWithinNearBand_TangentialOnly_NoStamp_NoPull" fullname="PlayModeTests.HB_IntegrationPlayModeTests.CircleWithinNearBand_TangentialOnly_NoStamp_NoPull" methodname="CircleWithinNearBand_TangentialOnly_NoStamp_NoPull" classname="PlayModeTests.HB_IntegrationPlayModeTests" runstate="Runnable" seed="1043216405" result="Skipped" label="Ignored" site="Parent" start-time="0001-01-01 00:00:00Z" end-time="0001-01-01 00:00:00Z" duration="0.000000" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+            <reason>
+              <message><![CDATA[OneTimeSetUp: Using HB_HaxballCoreScenariosTests for now]]></message>
+            </reason>
+          </test-case>
+          <test-case id="1130" name="ClosingSpeed_JustAboveThreshold_PredictsOnce" fullname="PlayModeTests.HB_IntegrationPlayModeTests.ClosingSpeed_JustAboveThreshold_PredictsOnce" methodname="ClosingSpeed_JustAboveThreshold_PredictsOnce" classname="PlayModeTests.HB_IntegrationPlayModeTests" runstate="Runnable" seed="2052279855" result="Skipped" label="Ignored" site="Parent" start-time="0001-01-01 00:00:00Z" end-time="0001-01-01 00:00:00Z" duration="0.000000" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+            <reason>
+              <message><![CDATA[OneTimeSetUp: Using HB_HaxballCoreScenariosTests for now]]></message>
+            </reason>
+          </test-case>
+          <test-case id="1129" name="ClosingSpeed_JustBelowThreshold_NoPrediction" fullname="PlayModeTests.HB_IntegrationPlayModeTests.ClosingSpeed_JustBelowThreshold_NoPrediction" methodname="ClosingSpeed_JustBelowThreshold_NoPrediction" classname="PlayModeTests.HB_IntegrationPlayModeTests" runstate="Runnable" seed="465115215" result="Skipped" label="Ignored" site="Parent" start-time="0001-01-01 00:00:00Z" end-time="0001-01-01 00:00:00Z" duration="0.000000" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+            <reason>
+              <message><![CDATA[OneTimeSetUp: Using HB_HaxballCoreScenariosTests for now]]></message>
+            </reason>
+          </test-case>
+          <test-case id="1139" name="DecelerateBeforeOverlap_NoPrediction" fullname="PlayModeTests.HB_IntegrationPlayModeTests.DecelerateBeforeOverlap_NoPrediction" methodname="DecelerateBeforeOverlap_NoPrediction" classname="PlayModeTests.HB_IntegrationPlayModeTests" runstate="Runnable" seed="1473088197" result="Skipped" label="Ignored" site="Parent" start-time="0001-01-01 00:00:00Z" end-time="0001-01-01 00:00:00Z" duration="0.000000" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+            <reason>
+              <message><![CDATA[OneTimeSetUp: Using HB_HaxballCoreScenariosTests for now]]></message>
+            </reason>
+          </test-case>
+          <test-case id="1150" name="DirectionChange_AfterCircling_OutsideNearBand_NoPull" fullname="PlayModeTests.HB_IntegrationPlayModeTests.DirectionChange_AfterCircling_OutsideNearBand_NoPull" methodname="DirectionChange_AfterCircling_OutsideNearBand_NoPull" classname="PlayModeTests.HB_IntegrationPlayModeTests" runstate="Runnable" seed="1803481857" result="Skipped" label="Ignored" site="Parent" start-time="0001-01-01 00:00:00Z" end-time="0001-01-01 00:00:00Z" duration="0.000000" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+            <reason>
+              <message><![CDATA[OneTimeSetUp: Using HB_HaxballCoreScenariosTests for now]]></message>
+            </reason>
+          </test-case>
+          <test-case id="1152" name="Dribble_ConstantPush_PlayerBehind_BallAhead" fullname="PlayModeTests.HB_IntegrationPlayModeTests.Dribble_ConstantPush_PlayerBehind_BallAhead" methodname="Dribble_ConstantPush_PlayerBehind_BallAhead" classname="PlayModeTests.HB_IntegrationPlayModeTests" runstate="Runnable" seed="564114624" result="Skipped" label="Ignored" site="Parent" start-time="0001-01-01 00:00:00Z" end-time="0001-01-01 00:00:00Z" duration="0.000000" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+            <reason>
+              <message><![CDATA[OneTimeSetUp: Using HB_HaxballCoreScenariosTests for now]]></message>
+            </reason>
+          </test-case>
+          <test-case id="1153" name="Dribble_Then_Release_BallDetachesAndSlowsDown" fullname="PlayModeTests.HB_IntegrationPlayModeTests.Dribble_Then_Release_BallDetachesAndSlowsDown" methodname="Dribble_Then_Release_BallDetachesAndSlowsDown" classname="PlayModeTests.HB_IntegrationPlayModeTests" runstate="Runnable" seed="1293851528" result="Skipped" label="Ignored" site="Parent" start-time="0001-01-01 00:00:00Z" end-time="0001-01-01 00:00:00Z" duration="0.000000" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+            <reason>
+              <message><![CDATA[OneTimeSetUp: Using HB_HaxballCoreScenariosTests for now]]></message>
+            </reason>
+          </test-case>
+          <test-case id="1143" name="DualCircling_OppositeDirections_NoPull" fullname="PlayModeTests.HB_IntegrationPlayModeTests.DualCircling_OppositeDirections_NoPull" methodname="DualCircling_OppositeDirections_NoPull" classname="PlayModeTests.HB_IntegrationPlayModeTests" runstate="Runnable" seed="1547186939" result="Skipped" label="Ignored" site="Parent" start-time="0001-01-01 00:00:00Z" end-time="0001-01-01 00:00:00Z" duration="0.000000" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+            <reason>
+              <message><![CDATA[OneTimeSetUp: Using HB_HaxballCoreScenariosTests for now]]></message>
+            </reason>
+          </test-case>
+          <test-case id="1148" name="FixedDeltaTimeVariation_Circle_NoPull" fullname="PlayModeTests.HB_IntegrationPlayModeTests.FixedDeltaTimeVariation_Circle_NoPull" methodname="FixedDeltaTimeVariation_Circle_NoPull" classname="PlayModeTests.HB_IntegrationPlayModeTests" runstate="Runnable" seed="782026668" result="Skipped" label="Ignored" site="Parent" start-time="0001-01-01 00:00:00Z" end-time="0001-01-01 00:00:00Z" duration="0.000000" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+            <reason>
+              <message><![CDATA[OneTimeSetUp: Using HB_HaxballCoreScenariosTests for now]]></message>
+            </reason>
+          </test-case>
+          <test-case id="1127" name="GrazingPass_CloseButNotPredicted_NoEffect" fullname="PlayModeTests.HB_IntegrationPlayModeTests.GrazingPass_CloseButNotPredicted_NoEffect" methodname="GrazingPass_CloseButNotPredicted_NoEffect" classname="PlayModeTests.HB_IntegrationPlayModeTests" runstate="Runnable" seed="2131146608" result="Skipped" label="Ignored" site="Parent" start-time="0001-01-01 00:00:00Z" end-time="0001-01-01 00:00:00Z" duration="0.000000" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+            <reason>
+              <message><![CDATA[OneTimeSetUp: Using HB_HaxballCoreScenariosTests for now]]></message>
+            </reason>
+          </test-case>
+          <test-case id="1128" name="HighSpeed_TangentialSkim_NoEffect" fullname="PlayModeTests.HB_IntegrationPlayModeTests.HighSpeed_TangentialSkim_NoEffect" methodname="HighSpeed_TangentialSkim_NoEffect" classname="PlayModeTests.HB_IntegrationPlayModeTests" runstate="Runnable" seed="1114652701" result="Skipped" label="Ignored" site="Parent" start-time="0001-01-01 00:00:00Z" end-time="0001-01-01 00:00:00Z" duration="0.000000" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+            <reason>
+              <message><![CDATA[OneTimeSetUp: Using HB_HaxballCoreScenariosTests for now]]></message>
+            </reason>
+          </test-case>
+          <test-case id="1138" name="HighTangentialLowNormal_NoEffectUntilThreshold" fullname="PlayModeTests.HB_IntegrationPlayModeTests.HighTangentialLowNormal_NoEffectUntilThreshold" methodname="HighTangentialLowNormal_NoEffectUntilThreshold" classname="PlayModeTests.HB_IntegrationPlayModeTests" runstate="Runnable" seed="462231988" result="Skipped" label="Ignored" site="Parent" start-time="0001-01-01 00:00:00Z" end-time="0001-01-01 00:00:00Z" duration="0.000000" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+            <reason>
+              <message><![CDATA[OneTimeSetUp: Using HB_HaxballCoreScenariosTests for now]]></message>
+            </reason>
+          </test-case>
+          <test-case id="1151" name="IdlePlayerNearBall_NoMagnetism" fullname="PlayModeTests.HB_IntegrationPlayModeTests.IdlePlayerNearBall_NoMagnetism" methodname="IdlePlayerNearBall_NoMagnetism" classname="PlayModeTests.HB_IntegrationPlayModeTests" runstate="Runnable" seed="571595103" result="Skipped" label="Ignored" site="Parent" start-time="0001-01-01 00:00:00Z" end-time="0001-01-01 00:00:00Z" duration="0.000000" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+            <reason>
+              <message><![CDATA[OneTimeSetUp: Using HB_HaxballCoreScenariosTests for now]]></message>
+            </reason>
+          </test-case>
+          <test-case id="1155" name="Kick_Close_NoWall_LaunchesForward" fullname="PlayModeTests.HB_IntegrationPlayModeTests.Kick_Close_NoWall_LaunchesForward" methodname="Kick_Close_NoWall_LaunchesForward" classname="PlayModeTests.HB_IntegrationPlayModeTests" runstate="Runnable" seed="1467557319" result="Skipped" label="Ignored" site="Parent" start-time="0001-01-01 00:00:00Z" end-time="0001-01-01 00:00:00Z" duration="0.000000" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+            <reason>
+              <message><![CDATA[OneTimeSetUp: Using HB_HaxballCoreScenariosTests for now]]></message>
+            </reason>
+          </test-case>
+          <test-case id="1156" name="Kick_TowardRightWall_BouncesBackReduced" fullname="PlayModeTests.HB_IntegrationPlayModeTests.Kick_TowardRightWall_BouncesBackReduced" methodname="Kick_TowardRightWall_BouncesBackReduced" classname="PlayModeTests.HB_IntegrationPlayModeTests" runstate="Runnable" seed="754603010" result="Skipped" label="Ignored" site="Parent" start-time="0001-01-01 00:00:00Z" end-time="0001-01-01 00:00:00Z" duration="0.000000" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+            <reason>
+              <message><![CDATA[OneTimeSetUp: Using HB_HaxballCoreScenariosTests for now]]></message>
+            </reason>
+          </test-case>
+          <test-case id="1149" name="Monitor_NoUnexpectedStamp_WhenNotPredicted" fullname="PlayModeTests.HB_IntegrationPlayModeTests.Monitor_NoUnexpectedStamp_WhenNotPredicted" methodname="Monitor_NoUnexpectedStamp_WhenNotPredicted" classname="PlayModeTests.HB_IntegrationPlayModeTests" runstate="Runnable" seed="1415933725" result="Skipped" label="Ignored" site="Parent" start-time="0001-01-01 00:00:00Z" end-time="0001-01-01 00:00:00Z" duration="0.000000" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+            <reason>
+              <message><![CDATA[OneTimeSetUp: Using HB_HaxballCoreScenariosTests for now]]></message>
+            </reason>
+          </test-case>
+          <test-case id="1134" name="OscillatingDistance_SubThreshold_NoEffect" fullname="PlayModeTests.HB_IntegrationPlayModeTests.OscillatingDistance_SubThreshold_NoEffect" methodname="OscillatingDistance_SubThreshold_NoEffect" classname="PlayModeTests.HB_IntegrationPlayModeTests" runstate="Runnable" seed="471277346" result="Skipped" label="Ignored" site="Parent" start-time="0001-01-01 00:00:00Z" end-time="0001-01-01 00:00:00Z" duration="0.000000" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+            <reason>
+              <message><![CDATA[OneTimeSetUp: Using HB_HaxballCoreScenariosTests for now]]></message>
+            </reason>
+          </test-case>
+          <test-case id="1125" name="PlayerApproach_NoEffectUntilOverlap_ThenContactResolves" fullname="PlayModeTests.HB_IntegrationPlayModeTests.PlayerApproach_NoEffectUntilOverlap_ThenContactResolves" methodname="PlayerApproach_NoEffectUntilOverlap_ThenContactResolves" classname="PlayModeTests.HB_IntegrationPlayModeTests" runstate="Runnable" seed="2087727195" result="Skipped" label="Ignored" site="Parent" start-time="0001-01-01 00:00:00Z" end-time="0001-01-01 00:00:00Z" duration="0.000000" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+            <reason>
+              <message><![CDATA[OneTimeSetUp: Using HB_HaxballCoreScenariosTests for now]]></message>
+            </reason>
+          </test-case>
+          <test-case id="1135" name="PlayerCirclesBallWhileBallDrifts_NoRadialAttraction" fullname="PlayModeTests.HB_IntegrationPlayModeTests.PlayerCirclesBallWhileBallDrifts_NoRadialAttraction" methodname="PlayerCirclesBallWhileBallDrifts_NoRadialAttraction" classname="PlayModeTests.HB_IntegrationPlayModeTests" runstate="Runnable" seed="833595055" result="Skipped" label="Ignored" site="Parent" start-time="0001-01-01 00:00:00Z" end-time="0001-01-01 00:00:00Z" duration="0.000000" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+            <reason>
+              <message><![CDATA[OneTimeSetUp: Using HB_HaxballCoreScenariosTests for now]]></message>
+            </reason>
+          </test-case>
+          <test-case id="1154" name="PushAgainstRightWall_NoBounce_StaysPinned" fullname="PlayModeTests.HB_IntegrationPlayModeTests.PushAgainstRightWall_NoBounce_StaysPinned" methodname="PushAgainstRightWall_NoBounce_StaysPinned" classname="PlayModeTests.HB_IntegrationPlayModeTests" runstate="Runnable" seed="1239925153" result="Skipped" label="Ignored" site="Parent" start-time="0001-01-01 00:00:00Z" end-time="0001-01-01 00:00:00Z" duration="0.000000" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+            <reason>
+              <message><![CDATA[OneTimeSetUp: Using HB_HaxballCoreScenariosTests for now]]></message>
+            </reason>
+          </test-case>
+          <test-case id="1147" name="RadiusSweep_AroundBand_Tangential_NoStamp" fullname="PlayModeTests.HB_IntegrationPlayModeTests.RadiusSweep_AroundBand_Tangential_NoStamp" methodname="RadiusSweep_AroundBand_Tangential_NoStamp" classname="PlayModeTests.HB_IntegrationPlayModeTests" runstate="Runnable" seed="1763351044" result="Skipped" label="Ignored" site="Parent" start-time="0001-01-01 00:00:00Z" end-time="0001-01-01 00:00:00Z" duration="0.000000" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+            <reason>
+              <message><![CDATA[OneTimeSetUp: Using HB_HaxballCoreScenariosTests for now]]></message>
+            </reason>
+          </test-case>
+          <test-case id="1137" name="RandomWalkOutsideOverlap_BallStable" fullname="PlayModeTests.HB_IntegrationPlayModeTests.RandomWalkOutsideOverlap_BallStable" methodname="RandomWalkOutsideOverlap_BallStable" classname="PlayModeTests.HB_IntegrationPlayModeTests" runstate="Runnable" seed="248809828" result="Skipped" label="Ignored" site="Parent" start-time="0001-01-01 00:00:00Z" end-time="0001-01-01 00:00:00Z" duration="0.000000" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+            <reason>
+              <message><![CDATA[OneTimeSetUp: Using HB_HaxballCoreScenariosTests for now]]></message>
+            </reason>
+          </test-case>
+          <test-case id="1136" name="SequentialPlayers_OneAtATime_NoPull" fullname="PlayModeTests.HB_IntegrationPlayModeTests.SequentialPlayers_OneAtATime_NoPull" methodname="SequentialPlayers_OneAtATime_NoPull" classname="PlayModeTests.HB_IntegrationPlayModeTests" runstate="Runnable" seed="331932488" result="Skipped" label="Ignored" site="Parent" start-time="0001-01-01 00:00:00Z" end-time="0001-01-01 00:00:00Z" duration="0.000000" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+            <reason>
+              <message><![CDATA[OneTimeSetUp: Using HB_HaxballCoreScenariosTests for now]]></message>
+            </reason>
+          </test-case>
+          <test-case id="1133" name="SpiralApproach_NoEarlyPull" fullname="PlayModeTests.HB_IntegrationPlayModeTests.SpiralApproach_NoEarlyPull" methodname="SpiralApproach_NoEarlyPull" classname="PlayModeTests.HB_IntegrationPlayModeTests" runstate="Runnable" seed="1108355206" result="Skipped" label="Ignored" site="Parent" start-time="0001-01-01 00:00:00Z" end-time="0001-01-01 00:00:00Z" duration="0.000000" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+            <reason>
+              <message><![CDATA[OneTimeSetUp: Using HB_HaxballCoreScenariosTests for now]]></message>
+            </reason>
+          </test-case>
+          <test-case id="1146" name="Tangential_WithSmallRadialJitter_SubThreshold_NoStamp" fullname="PlayModeTests.HB_IntegrationPlayModeTests.Tangential_WithSmallRadialJitter_SubThreshold_NoStamp" methodname="Tangential_WithSmallRadialJitter_SubThreshold_NoStamp" classname="PlayModeTests.HB_IntegrationPlayModeTests" runstate="Runnable" seed="861931541" result="Skipped" label="Ignored" site="Parent" start-time="0001-01-01 00:00:00Z" end-time="0001-01-01 00:00:00Z" duration="0.000000" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+            <reason>
+              <message><![CDATA[OneTimeSetUp: Using HB_HaxballCoreScenariosTests for now]]></message>
+            </reason>
+          </test-case>
+          <test-case id="1131" name="TwoPlayers_Near_NoPullOnBall" fullname="PlayModeTests.HB_IntegrationPlayModeTests.TwoPlayers_Near_NoPullOnBall" methodname="TwoPlayers_Near_NoPullOnBall" classname="PlayModeTests.HB_IntegrationPlayModeTests" runstate="Runnable" seed="480774202" result="Skipped" label="Ignored" site="Parent" start-time="0001-01-01 00:00:00Z" end-time="0001-01-01 00:00:00Z" duration="0.000000" asserts="0">
+            <properties>
+              <property name="_JOINTYPE" value="UnityCombinatorial" />
+            </properties>
+            <reason>
+              <message><![CDATA[OneTimeSetUp: Using HB_HaxballCoreScenariosTests for now]]></message>
+            </reason>
+          </test-case>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>
