@@ -30,8 +30,8 @@ public partial class PlayerNetwork : NetworkBehaviour
     public bool disableClientInputForTests = false;
 
     [Header("Anti-magnetism chase")]
-    [Tooltip("Se true, applica un piccolo cuscinetto quando insegui la palla da dietro per evitare contatto perfetto (effetto calamita).")]
-    public bool enableAntiMagnetChase = true;
+    [Tooltip("Se true, applica un piccolo cuscinetto quando insegui la palla da dietro per evitare contatto perfetto (effetto calamita). DEPRECATED: prefer HB_PlayerKick gating instead.")]
+    public bool enableAntiMagnetChase = false;  // Disabled: contact gating is now handled in HB_PlayerKick
     [Tooltip("Gap aggiuntivo oltre sumR quando insegui la palla da dietro (m).")]
     public float chaseExtraGap = 0.02f;
     [Tooltip("Minima closing speed lungo la direzione palla per considerare un vero push (m/s). Sotto questa soglia, applichiamo il cuscinetto.")]

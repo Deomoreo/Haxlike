@@ -60,7 +60,7 @@ public class HB_Ball : NetworkBehaviour
 
     [Header("Anti-magnetism stick")]
     [Tooltip("Minima velocità radiale del player verso la ball (m/s) per attivare l'hard-stick (dribbling). Se troppo bassa, niente stick → meno effetto calamita quando accompagni.")]
-    public float minApproachForStick = 0.3f;
+    public float minApproachForStick = 0.5f;  // Increased from 0.3 to reduce magnetism
 
     [Header("Debug Capture")]
     public int capturePushCount = 0;
@@ -296,6 +296,16 @@ public class HB_Ball : NetworkBehaviour
 
     /// Contatto locale: CHIAMALA SOLO se il player è a distanza <= sumR+nearBand.
     /// Il player decide quando chiamarla; qui non c'è ricerca layer.
+    /// 
+    /// Anti-magnetism design:
+    /// - Hard-stick (dribbling): Only when pN > minApproachForStick (player pushing with intent)
+    /// - Overlap correction: Only when pN > minApproachForStick/2 (gentle threshold for repositioning)
+    /// - Graze band: Only when pN > minApproachForStick/3 AND bN < 0 (ball moving inward)
+    /// 
+    /// This prevents magnetism when player is:
+    /// - Just escorting/paralleling the ball (low pN)
+    /// - Moving tangentially near the ball (low radial component)
+    /// - Chasing with similar speed (closingSpeed ~ 0)
     [Server]
     public void ContactFromPlayer(Vector2 playerPos, Vector2 playerVel, float playerRadius)
     {
@@ -387,14 +397,17 @@ public class HB_Ball : NetworkBehaviour
             return;
         }
 
+        // Overlap correction: only reposition if player is actually pushing (pN > threshold)
+        // to avoid magnetism when player is just escorting
         if (dist < sumR)
         {
             p = playerPos + n * sumR;
-            if (pN > 0f)
+            // Only apply velocity change if player is pushing with sufficient force
+            if (pN > minApproachForStick * 0.5f) // Half the stick threshold for gentler overlap
                 v = n * pN * 1.2f;
 
             float wallX = right - radius;
-            if (p.x >= wallX - 0.12f && pN > 0f)
+            if (p.x >= wallX - 0.12f && pN > minApproachForStick * 0.5f)
             {
                 holdRightBackoff = Mathf.Max(holdRightBackoff, wallHoldBackoff);
                 holdExpireTime = Time.unscaledTime + wallHoldDuration;
@@ -413,8 +426,10 @@ public class HB_Ball : NetworkBehaviour
             return;
         }
 
+        // Graze band: only apply if player is actually approaching (pN > threshold)
+        // to prevent magnetism when player is just moving parallel or following
         float grazeBand = Mathf.Max(nearBand, 0.055f);
-        if (dist <= sumR + grazeBand && bN < 0f)
+        if (dist <= sumR + grazeBand && bN < 0f && pN > minApproachForStick * 0.3f)
         {
             float reduce = Mathf.Min(-bN, 2.0f);
             v += n * reduce * 0.35f;
